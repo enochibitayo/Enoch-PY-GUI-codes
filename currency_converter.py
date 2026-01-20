@@ -4,7 +4,7 @@ from tkinter import ttk, messagebox
 # Exchange rates (base: USD)
 rates = {
     "USD": 1.0,
-    "NGN": 1500.0,
+    "NGN": 1700.0,
     "EUR": 0.92,
     "GBP": 0.78,
     "JPY": 145.0
